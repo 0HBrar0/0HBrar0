@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="t d">
 <title id="t">Telemetry for 0HBrar0</title>
-<desc id="d">4 public projects, 64 commits in the last 12 weeks. Languages: TypeScript 34%, Python 33%, JavaScript 21%, CSS 10%, HTML 2%, Other 1%.</desc>
-<rect x="0.5" y="0.5" width="1199" height="389" rx="14" fill="#0d1117" stroke="#1c2a2b"/>
+<desc id="d">5 public projects, 65 commits in the last 12 weeks. Languages: TypeScript 34%, Python 33%, JavaScript 21%, CSS 10%, HTML 2%, Other 1%.</desc>
+<rect x="0.5" y="0.5" width="1199" height="429" rx="14" fill="#0d1117" stroke="#1c2a2b"/>
 <text x="64" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#7d8b93">telemetry</text>
-<text x="1136" y="52" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1" fill="#7d8b93">rebuilt Dec 6, 2026</text>
-<text x="64" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="600" fill="#e6edf3">4</text>
+<text x="1136" y="52" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1" fill="#7d8b93">rebuilt Dec 7, 2026</text>
+<text x="64" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="600" fill="#e6edf3">5</text>
 <text x="65" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">public projects</text>
-<text x="214" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="600" fill="#e6edf3">64</text>
+<text x="214" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="600" fill="#e6edf3">65</text>
 <text x="215" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">commits · 12 wks</text>
 <text x="364" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="600" fill="#e6edf3">7</text>
 <text x="365" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">languages</text>
@@ -33,7 +33,7 @@
 <text x="968" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e6edf3">Other <tspan fill="#7d8b93">1.0%</tspan></text>
 <line x1="64" y1="174" x2="1136" y2="174" stroke="#16212a"/>
 <circle cx="68" cy="204" r="3.5" fill="#3fd0b0" fill-opacity="1"/>
-<text x="84" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">pairdesk-releases</text>
+<text x="84" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">siphon-releases</text>
 <rect x="430" y="208.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="452" y="208.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="474" y="208.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
@@ -47,9 +47,9 @@
 <rect x="650" y="208.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="672" y="188.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
 <text x="720" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">1 commits</text>
-<text x="1136" y="208" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Dec 2</text>
+<text x="1136" y="208" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Dec 7</text>
 <circle cx="68" cy="244" r="3.5" fill="#3fd0b0" fill-opacity="1"/>
-<text x="84" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">clawdkin</text>
+<text x="84" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">pairdesk-releases</text>
 <rect x="430" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="452" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="474" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
@@ -58,43 +58,59 @@
 <rect x="540" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="562" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="584" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<rect x="606" y="234.0" width="14" height="16.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
+<rect x="606" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="628" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<rect x="650" y="228.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
-<rect x="672" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<text x="720" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">5 commits</text>
-<text x="1136" y="248" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Nov 28</text>
+<rect x="650" y="248.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="672" y="228.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
+<text x="720" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">1 commits</text>
+<text x="1136" y="248" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Dec 2</text>
 <circle cx="68" cy="284" r="3.5" fill="#3fd0b0" fill-opacity="1"/>
-<text x="84" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">world-line</text>
+<text x="84" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">clawdkin</text>
 <rect x="430" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="452" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="474" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="496" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="518" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="540" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<rect x="562" y="268.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
-<rect x="584" y="285.3" width="14" height="4.7" rx="2" fill="#3fd0b0" fill-opacity="1"/>
-<rect x="606" y="281.0" width="14" height="9.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
-<rect x="628" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<rect x="650" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="562" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="584" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="606" y="268.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
+<rect x="628" y="268.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
+<rect x="650" y="277.0" width="14" height="13.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
 <rect x="672" y="288.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<text x="720" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">33 commits</text>
-<text x="1136" y="288" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Nov 12</text>
+<text x="720" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">5 commits</text>
+<text x="1136" y="288" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Nov 28</text>
 <circle cx="68" cy="324" r="3.5" fill="#3fd0b0" fill-opacity="1"/>
-<text x="84" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">tell-my-pc</text>
+<text x="84" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">world-line</text>
 <rect x="430" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="452" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="474" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="496" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="518" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="540" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<rect x="562" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<rect x="584" y="308.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
-<rect x="606" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="562" y="308.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
+<rect x="584" y="325.3" width="14" height="4.7" rx="2" fill="#3fd0b0" fill-opacity="1"/>
+<rect x="606" y="321.0" width="14" height="9.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
 <rect x="628" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="650" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
 <rect x="672" y="328.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
-<text x="720" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">25 commits</text>
-<text x="1136" y="328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Nov 8</text>
-<text x="430" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8b93">← 12 weeks of commits, one bar per week</text>
+<text x="720" y="328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">33 commits</text>
+<text x="1136" y="328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Nov 12</text>
+<circle cx="68" cy="364" r="3.5" fill="#3fd0b0" fill-opacity="1"/>
+<text x="84" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">tell-my-pc</text>
+<rect x="430" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="452" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="474" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="496" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="518" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="540" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="562" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="584" y="348.0" width="14" height="22.0" rx="2" fill="#3fd0b0" fill-opacity="1"/>
+<rect x="606" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="628" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="650" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<rect x="672" y="368.0" width="14" height="2.0" rx="2" fill="#16232a" fill-opacity="1"/>
+<text x="720" y="368" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">25 commits</text>
+<text x="1136" y="368" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8b93">active · last commit Nov 8</text>
+<text x="430" y="414" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8b93">← 12 weeks of commits, one bar per week</text>
 </svg>

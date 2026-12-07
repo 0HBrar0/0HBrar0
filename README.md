@@ -60,12 +60,12 @@ Not public yet, so treat these as directions rather than results.
 
 <sub>LATEST COMMITS</sub><br>
 <!-- log:start -->
+`2026-12-07` &nbsp; [siphon-releases](https://github.com/0HBrar0/siphon-releases) &nbsp; [Initial commit](https://github.com/0HBrar0/siphon-releases/commit/d6f0f62a7aa96d90c18fc61dda4328ca171fe95a)<br>
 `2026-12-02` &nbsp; [pairdesk-releases](https://github.com/0HBrar0/pairdesk-releases) &nbsp; [Initial commit](https://github.com/0HBrar0/pairdesk-releases/commit/bd6f1aef6c5a143b40e3dfd714823fa8311ae501)<br>
 `2026-11-28` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Cap the frame rate by what is on screen; draw without the GPU on Windows](https://github.com/0HBrar0/clawdkin/commit/4ca9cc7f7d5866dc729af2869672db5e727dfa7b)<br>
 `2026-11-23` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Code sprint: keep its typing words from piling up](https://github.com/0HBrar0/clawdkin/commit/379f8b14644e5c5a0d586e1be19628022d5572b9)<br>
 `2026-11-23` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Clawdkin 0.1.2: one right-click card, six new tricks](https://github.com/0HBrar0/clawdkin/commit/85d66dea8c8832c43dbfb6226c2b68eb3c1433d7)<br>
 `2026-11-15` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Log errors to ~/.clawdkin/errors.log, isolate test instances, tidy up](https://github.com/0HBrar0/clawdkin/commit/a738984abc3042d8b130febf7cc45441cd364840)<br>
-`2026-11-15` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Clawdkin 0.1.0](https://github.com/0HBrar0/clawdkin/commit/aec1905d1a32242b4d2d8b70cc74523ddf892bf7)<br>
 <!-- log:end -->
 
 <sub>This section rebuilds itself every day: a [GitHub Action](.github/workflows/build.yml) runs a [small Python script](scripts/build.py) against the GitHub API and redraws the panel. No third-party widgets.</sub>
