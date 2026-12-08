@@ -60,12 +60,12 @@ Not public yet, so treat these as directions rather than results.
 
 <sub>LATEST COMMITS</sub><br>
 <!-- log:start -->
-`2026-12-07` &nbsp; [siphon-releases](https://github.com/0HBrar0/siphon-releases) &nbsp; [Initial commit](https://github.com/0HBrar0/siphon-releases/commit/d6f0f62a7aa96d90c18fc61dda4328ca171fe95a)<br>
-`2026-12-02` &nbsp; [pairdesk-releases](https://github.com/0HBrar0/pairdesk-releases) &nbsp; [Initial commit](https://github.com/0HBrar0/pairdesk-releases/commit/bd6f1aef6c5a143b40e3dfd714823fa8311ae501)<br>
-`2026-11-28` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Cap the frame rate by what is on screen; draw without the GPU on Windows](https://github.com/0HBrar0/clawdkin/commit/4ca9cc7f7d5866dc729af2869672db5e727dfa7b)<br>
-`2026-11-23` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Code sprint: keep its typing words from piling up](https://github.com/0HBrar0/clawdkin/commit/379f8b14644e5c5a0d586e1be19628022d5572b9)<br>
-`2026-11-23` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Clawdkin 0.1.2: one right-click card, six new tricks](https://github.com/0HBrar0/clawdkin/commit/85d66dea8c8832c43dbfb6226c2b68eb3c1433d7)<br>
-`2026-11-15` &nbsp; [clawdkin](https://github.com/0HBrar0/clawdkin) &nbsp; [Log errors to ~/.clawdkin/errors.log, isolate test instances, tidy up](https://github.com/0HBrar0/clawdkin/commit/a738984abc3042d8b130febf7cc45441cd364840)<br>
+`2026-12-08` &nbsp; [SnowGlobe](https://github.com/0HBrar0/SnowGlobe) &nbsp; [README: Instagram link](https://github.com/0HBrar0/SnowGlobe/commit/e0038cef13b4fc282644d609cf9051f90ed37305)<br>
+`2026-12-08` &nbsp; [SnowGlobe](https://github.com/0HBrar0/SnowGlobe) &nbsp; [Fuller globe shake, smooth frost scraping, scripted-cursor tests for snowballs and frost, city weather test](https://github.com/0HBrar0/SnowGlobe/commit/838a302b447ecd71f6d94734e468b76c75fbde74)<br>
+`2026-12-08` &nbsp; [SnowGlobe](https://github.com/0HBrar0/SnowGlobe) &nbsp; [Feature fixes after desktop tests: globe swirl, smooth frost, taskbar snow under maximised windows, Santa target, rain, menu layout; README pictures](https://github.com/0HBrar0/SnowGlobe/commit/7ee32dfc087f9f4debddfce2bcf163b8e9785960)<br>
+`2026-12-08` &nbsp; [SnowGlobe](https://github.com/0HBrar0/SnowGlobe) &nbsp; [Rendered sprites, folder icons, wallpapers](https://github.com/0HBrar0/SnowGlobe/commit/97c70a274f3195bb4c2f0bd1165fdda329d5bd33)<br>
+`2026-12-08` &nbsp; [SnowGlobe](https://github.com/0HBrar0/SnowGlobe) &nbsp; [Softer drifts, faster settling, test batch script](https://github.com/0HBrar0/SnowGlobe/commit/c4cddb39b47c2b5993728a71811967703dd86eda)<br>
+`2026-12-08` &nbsp; [SnowGlobe](https://github.com/0HBrar0/SnowGlobe) &nbsp; [macOS app, promo pictures, test switches](https://github.com/0HBrar0/SnowGlobe/commit/4e4c3454fea17a91b6eb6e371be496e4ed57971f)<br>
 <!-- log:end -->
 
 <sub>This section rebuilds itself every day: a [GitHub Action](.github/workflows/build.yml) runs a [small Python script](scripts/build.py) against the GitHub API and redraws the panel. No third-party widgets.</sub>
